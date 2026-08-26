@@ -2,7 +2,7 @@
 <br>
 #### Journal Article
 
-- Mao, J.†, <strong style="background-color: lightgreen;">Zhou, K.†</strong>, Guo, L.†, Li, M., Liu, W.*, & Wei, S. (2026). When and Why Group Pay Dispersion Enhances Employee Performance: A Collective Identity Orientation Perspective. *Human Resource Management*, Advance online publication.(FT-50; JCR: Q1; ABS: 4)</strong>  [[Paper Link]](https://doi.org/10.1002/hrm.70090)
+- Mao, J.†, <strong style="background-color: lightgreen;">Zhou, K.†</strong>, Guo, L.†, Li, M., Liu, W.*, & Wei, S. (2026). When and why group pay dispersion enhances employee performance: A collective identity orientation perspective. *Human Resource Management*, Advance online publication.(FT-50; JCR: Q1; ABS: 4)</strong>  [[Paper Link]](https://doi.org/10.1002/hrm.70090)
 - 
 
 - Ouyang, X., <strong style="background-color: lightgreen;">Zhou, K.</strong>, Huang, Y., & Xiong, H. (2026). The knowledge-hiding dilemma of leaders: conflicting effects of leader identity on top–down knowledge hiding and the role of hierarchy of authority. *Journal of Knowledge Management*, Advance online publication. <strong>(JCR: Q1; ABS: 3)</strong> [[Paper Link]](https://doi.org/10.1108/JKM-06-2025-0946)
