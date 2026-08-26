@@ -2,9 +2,12 @@
 <br>
 #### Journal Article
 
+- Mao, J.†, <strong style="background-color: lightgreen;">Zhou, K.†</strong>, Guo, L.†, Li, M., Liu, W.*, & Wei, S. (2026). When and Why Group Pay Dispersion Enhances Employee Performance: A Collective Identity Orientation Perspective. *Human Resource Management*, Advance online publication.(FT-50; JCR: Q1; ABS: 4)</strong>  [[Paper Link]](https://doi.org/10.1002/hrm.70090)
+- 
+
 - Ouyang, X., <strong style="background-color: lightgreen;">Zhou, K.</strong>, Huang, Y., & Xiong, H. (2026). The knowledge-hiding dilemma of leaders: conflicting effects of leader identity on top–down knowledge hiding and the role of hierarchy of authority. *Journal of Knowledge Management*, Advance online publication. <strong>(JCR: Q1; ABS: 3)</strong> [[Paper Link]](https://doi.org/10.1108/JKM-06-2025-0946)
 
-- <strong style="background-color: lightgreen;">Zhou, K.*</strong>, & Hu, J. (2025). The implications of COVID-19 for employee health: The moderating roles of perceived government benevolence, leader empathy, and family centrality. *Asia Pacific Journal of Management*, Advance online publication. <strong>(JCR: Q2; ABS: 3)</strong> [[Paper Link]](https://doi.org/10.1007/s10490-025-10031-7)
+- <strong style="background-color: lightgreen;">Zhou, K.*</strong>, & Hu, J. (2026). The implications of COVID-19 for employee health: The moderating roles of perceived government benevolence, leader empathy, and family centrality. *Asia Pacific Journal of Management*, *43*, 1195–1223. <strong>(JCR: Q2; ABS: 3)</strong> [[Paper Link]](https://doi.org/10.1007/s10490-025-10031-7)
 
 - Liu, W. <strong style="background-color: lightgreen;">Zhou, K.</strong>, Ouyang, X.*, Chen, S. & Gao, K. (2026). When invisible eyes undermine proactive efforts: the effect of electronic performance monitoring on job crafting. *Internet Research*, *36*(1), 397–416. <strong>(JCR: Q1; ABS: 3)</strong> [[Paper Link]](https://doi.org/10.1108/INTR-03-2024-0422)
 
